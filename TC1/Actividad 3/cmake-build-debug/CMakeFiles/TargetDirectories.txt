@@ -1,0 +1,3 @@
+C:/Users/ansat/Desktop/TC1/Actividad 3/cmake-build-debug/CMakeFiles/Actividad_3.dir
+C:/Users/ansat/Desktop/TC1/Actividad 3/cmake-build-debug/CMakeFiles/edit_cache.dir
+C:/Users/ansat/Desktop/TC1/Actividad 3/cmake-build-debug/CMakeFiles/rebuild_cache.dir
